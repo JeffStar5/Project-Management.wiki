@@ -1,2 +1,2 @@
-[Dad's Notes]
+[Dad's notes](Dad's notes)
 dsaddsad
