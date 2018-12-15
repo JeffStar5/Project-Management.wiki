@@ -1,1 +1,1 @@
-[Dad's notes](Dad's-notes)
+A project maneegers main job is to keep the team on track and on budget. It is important because pro project managers buisness costs lots of money. But it is important to make sure your project is good and has good quality or you just wasted all your time and money. 
