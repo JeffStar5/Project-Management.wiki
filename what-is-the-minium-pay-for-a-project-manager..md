@@ -1,0 +1,1 @@
+74,000 is the lowest average salary.
